@@ -1,6 +1,6 @@
 {
-  "build": "0.38.0-18072bec204f",
-  "version": "0.38.0",
+  "build": "0.39.0-92b13570ab3d",
+  "version": "0.39.0",
   "assets": [
     {
       "url": "artwork/adventure/first-secret.webp",
@@ -6148,6 +6148,76 @@
       "bytes": 26452
     },
     {
+      "url": "artwork/ground/DBA_FLIGHT.webp",
+      "sha256": "ec4c91f8915be1df74d26732790c233add3a751309cba4e9509ed4e49d695db7",
+      "bytes": 24766
+    },
+    {
+      "url": "artwork/ground/DBI_DIVINE_WATER.webp",
+      "sha256": "dd97527c7333f7d9f8181e2c6464b9aa9521003f20c314dc639f5a4fd29ae923",
+      "bytes": 16128
+    },
+    {
+      "url": "artwork/ground/ground-107.webp",
+      "sha256": "b7f725f8bf22399e9ab7210994c823ccbe3ef2831165ebc80d06ea572c5b2783",
+      "bytes": 37280
+    },
+    {
+      "url": "artwork/ground/ground-112.webp",
+      "sha256": "583b51d022cd0a43ced2f0c6b581ccb7f3fb95a3556e1db0bc07296cce4e415d",
+      "bytes": 53024
+    },
+    {
+      "url": "artwork/ground/ground-117.webp",
+      "sha256": "5aac763d2e2aaafa898c4fa7d8c5b5a6b6e3b6b3ee4f911e18307cb537682fc5",
+      "bytes": 45486
+    },
+    {
+      "url": "artwork/ground/ground-121.webp",
+      "sha256": "091fbe09ae2ebb0aa7cdd74171e2292a3ce83e33f83a7b7e3feef9c382918711",
+      "bytes": 34696
+    },
+    {
+      "url": "artwork/ground/ground-132.webp",
+      "sha256": "0cc3063a15db6d4c1ecd991febdb1d712544088de8751a6d5fc51ed1f921aec8",
+      "bytes": 34624
+    },
+    {
+      "url": "artwork/ground/ground-145.webp",
+      "sha256": "cd73e2a401e38a1c136e6a609eb3c514f70e52316edf7e4d156d0fe001f7ea76",
+      "bytes": 37012
+    },
+    {
+      "url": "artwork/ground/ground-162.webp",
+      "sha256": "683d1cb78784a97b5efe4851dfb78da76989d23bad4624ce4d3d46b92db8a66c",
+      "bytes": 20612
+    },
+    {
+      "url": "artwork/ground/ground-180.webp",
+      "sha256": "4e70099b660e6cd88d5c4ac6d864f2803999765e5d64927f0c73156649cca32b",
+      "bytes": 36776
+    },
+    {
+      "url": "artwork/ground/ground-36.webp",
+      "sha256": "a708e19ec8df74a3c1eb4d71e821d45ee230bfe8359f7dcff2b4af3d0c476f1e",
+      "bytes": 20556
+    },
+    {
+      "url": "artwork/ground/ground-47.webp",
+      "sha256": "17af4eddcb7d2f90c054504aa972d7d75112393408b3a3f970701e93f32f1808",
+      "bytes": 22814
+    },
+    {
+      "url": "artwork/ground/ground-72.webp",
+      "sha256": "c240306203d32d3f52c5aebbdd1feb9751ccb728384a2d9e76738e74a7aaef6f",
+      "bytes": 39964
+    },
+    {
+      "url": "artwork/ground/ground-88.webp",
+      "sha256": "d362e343e23c2e2d9163e4b345c639d80e3ce6573dc531f6fc32c413b592b14a",
+      "bytes": 46232
+    },
+    {
       "url": "artwork/journal/journal.webp",
       "sha256": "f083ade030a6109e78b579e6ed43a071014a3ed3d151a7530a497ec9ed3c35cb",
       "bytes": 248446
@@ -6933,19 +7003,19 @@
       "bytes": 368494
     },
     {
-      "url": "assets/index-Ckobu35L.js",
-      "sha256": "5a4d7d21f1908cf31763abce196fbc9eeaedf14b377ee24f61857a1507664bb8",
-      "bytes": 8032101
+      "url": "assets/index-DDHUOxIr.css",
+      "sha256": "5deb365cbed8575afa79cc7b5efe32b00ec0a2c7a984c55907ea54e436bc72a1",
+      "bytes": 291951
     },
     {
-      "url": "assets/index-Dh865JIk.css",
-      "sha256": "a07ab561b2a4ba833f21b4d4943e648db8874d0a578a64513676ef88df842f42",
-      "bytes": 282591
+      "url": "assets/index-GfJzT5NE.js",
+      "sha256": "3d68643e89660113ff35477ec68f1ef19217738e8fff277264828f2e213b9871",
+      "bytes": 8274775
     },
     {
-      "url": "assets/saveValidation.worker-Dpsw91t4.js",
-      "sha256": "542f3c496e401c9dea830f7b5b98e8c4c46efee287051e21ac0c5056e55d9afa",
-      "bytes": 6465498
+      "url": "assets/saveValidation.worker-5oOjZvgi.js",
+      "sha256": "e72dce6dfc26b6faedef015e595ff37a5eb6b0bb6752464920dc1c86e3143170",
+      "bytes": 6537783
     },
     {
       "url": "clips/afterimage-ending.webp",
@@ -7794,7 +7864,7 @@
     },
     {
       "url": "index.html",
-      "sha256": "1a9abe64fdd320b68e8fdd6cfd158737b26e4ac4d03ec55213f2a71b8fce0cb4",
+      "sha256": "d9fcf2554436b2091528bf715e862cb92338782fd7453f37d9380c0db5dee461",
       "bytes": 2072
     },
     {
@@ -8242,7 +8312,50 @@
         }
       ],
       "bytes": 203479
+    },
+    {
+      "id": "soundtrack",
+      "title": "Harbour lights",
+      "start": 0,
+      "assets": [
+        {
+          "url": "score/breakthrough.m4a",
+          "sha256": "24de4712a5197dc76da88c0fdb9e24437e2eefa7a60b0427a4e80956279b037e",
+          "bytes": 120838
+        },
+        {
+          "url": "score/home.m4a",
+          "sha256": "841359c3ba36ea53ce8c6aabfd143e59dd23d27654cbdffd0792c1d893e4f4c0",
+          "bytes": 918655
+        },
+        {
+          "url": "score/journey.m4a",
+          "sha256": "d717698786ac3dc1ead8c99546a26b676a930e993dcda5b92e1baf60dbefa821",
+          "bytes": 853782
+        },
+        {
+          "url": "score/reflection.m4a",
+          "sha256": "06245b8fa3bce03e465fbc67cfb190fe2a987f4e1586caef91c6c951caf84572",
+          "bytes": 495443
+        },
+        {
+          "url": "score/shore.m4a",
+          "sha256": "752c4858dacf6318b71c9c8a15f12345774ecc92aaf55c287fe1c113e9fa49c6",
+          "bytes": 293796
+        },
+        {
+          "url": "score/training.m4a",
+          "sha256": "e85df9cce3d8e23b48735737552e5930bbac0cead5da8a744ccccf3ca6532385",
+          "bytes": 917917
+        },
+        {
+          "url": "score/yard.m4a",
+          "sha256": "ad229e22a60d5bc0c449064f2489610dde2c94bea165a3ae82d2fe995e8e9493",
+          "bytes": 293922
+        }
+      ],
+      "bytes": 3894353
     }
   ],
-  "bytes": 99735157
+  "bytes": 100529446
 }
